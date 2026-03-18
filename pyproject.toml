@@ -1,0 +1,11 @@
+[project]
+name = "book-manager"
+version = "0.1.0"
+description = "Book Manager"
+requires-python = ">=3.10"
+dependencies = [
+    "pyqt6",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
